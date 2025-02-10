@@ -1,0 +1,2 @@
+# Gestor de Citas Médicas
+Este sistema permite la administración de citas médicas de manera local, utilizando archivos JSON para el almacenamiento de datos. Proporciona funcionalidades para gestionar doctores, pacientes y citas, asegurando la portabilidad del sistema como un **FAT JAR**.
